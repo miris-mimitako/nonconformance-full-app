@@ -1,0 +1,1983 @@
+{
+  "cases": [
+    {
+      "case_id": "demo-expanded-1",
+      "case_number": "DEMO-101",
+      "tenant_id": "demo",
+      "track_type": "FULL_8D",
+      "status": "CLOSED",
+      "severity": "S2",
+      "title": "軸受の焼付き",
+      "problem_fact": "軸受の焼付きを確認。公開・ローカル共通の架空事例です。",
+      "occurred_at": "2026-12-03T00:00:00.000Z",
+      "detected_at": "2026-12-08T00:00:00.000Z",
+      "owner_user_id": "user-lead",
+      "created_by": "user-lead",
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z",
+      "version": 1,
+      "reopen_count": 0,
+      "customer_impact": false,
+      "safety_regulatory": false
+    },
+    {
+      "case_id": "demo-expanded-2",
+      "case_number": "DEMO-102",
+      "tenant_id": "demo",
+      "track_type": "FULL_8D",
+      "status": "INVESTIGATING",
+      "severity": "S1",
+      "title": "部品表面の傷",
+      "problem_fact": "部品表面の傷を確認。公開・ローカル共通の架空事例です。",
+      "occurred_at": "2026-12-03T00:00:00.000Z",
+      "detected_at": "2026-12-08T00:00:00.000Z",
+      "owner_user_id": "user-lead",
+      "created_by": "user-lead",
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z",
+      "version": 1,
+      "reopen_count": 0,
+      "customer_impact": true,
+      "safety_regulatory": false
+    },
+    {
+      "case_id": "demo-expanded-3",
+      "case_number": "DEMO-103",
+      "tenant_id": "demo",
+      "track_type": "FULL_8D",
+      "status": "ACTION_EXECUTING",
+      "severity": "S3",
+      "title": "寸法のばらつき",
+      "problem_fact": "寸法のばらつきを確認。公開・ローカル共通の架空事例です。",
+      "occurred_at": "2026-12-03T00:00:00.000Z",
+      "detected_at": "2026-12-08T00:00:00.000Z",
+      "owner_user_id": "user-lead",
+      "created_by": "user-lead",
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z",
+      "version": 1,
+      "reopen_count": 0,
+      "customer_impact": false,
+      "safety_regulatory": false
+    },
+    {
+      "case_id": "demo-expanded-4",
+      "case_number": "DEMO-104",
+      "tenant_id": "demo",
+      "track_type": "LIGHTWEIGHT",
+      "status": "EFFECTIVENESS_AND_YOKOTEN",
+      "severity": "S4",
+      "title": "梱包ラベルの誤表示",
+      "problem_fact": "梱包ラベルの誤表示を確認。公開・ローカル共通の架空事例です。",
+      "occurred_at": "2026-12-03T00:00:00.000Z",
+      "detected_at": "2026-12-08T00:00:00.000Z",
+      "owner_user_id": "user-lead",
+      "created_by": "user-lead",
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z",
+      "version": 1,
+      "reopen_count": 0,
+      "customer_impact": false,
+      "safety_regulatory": false
+    }
+  ],
+  "sets": {
+    "demo-expanded-1": {
+      "containments": [
+        {
+          "containment_id": "demo-expanded-1-contain",
+          "case_id": "demo-expanded-1",
+          "containment_type": "SHIP_HOLD",
+          "description": "対象ロットの出荷を一時保留",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "logs": [
+        {
+          "log_id": "demo-expanded-1-log-1",
+          "case_id": "demo-expanded-1",
+          "entry_type": "FACT",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "現物の状態と対象ロットを確認"
+        },
+        {
+          "log_id": "demo-expanded-1-log-2",
+          "case_id": "demo-expanded-1",
+          "entry_type": "INFERENCE",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "対照品と条件差を比較する"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "demo-expanded-1-event-1",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "図面改訂",
+          "start_at": "2026-12-01T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：図面改訂",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-2",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "材料受入",
+          "start_at": "2026-12-02T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：材料受入",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-3",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "加工開始",
+          "start_at": "2026-12-03T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：加工開始",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-4",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "設備点検",
+          "start_at": "2026-12-04T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：設備点検",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-5",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "INSPECTION",
+          "event_type_code": "DEMO",
+          "title": "工程内検査",
+          "start_at": "2026-12-05T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：工程内検査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-6",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "SHIPMENT_CUSTOMER",
+          "event_type_code": "DEMO",
+          "title": "出荷確認",
+          "start_at": "2026-12-06T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：出荷確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-7",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "DEFECT_EVENT",
+          "event_type_code": "DEMO",
+          "title": "不具合を検出",
+          "start_at": "2026-12-07T00:00:00.000Z",
+          "fact_type": "INFERENCE",
+          "source_system": "MANUAL",
+          "description": "架空事例：不具合を検出",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-8",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "INVESTIGATION",
+          "event_type_code": "DEMO",
+          "title": "分解調査",
+          "start_at": "2026-12-08T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：分解調査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-9",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "測定記録",
+          "start_at": "2026-12-09T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：測定記録",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-10",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "対照試験",
+          "start_at": "2026-12-10T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：対照試験",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-11",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "検証計画",
+          "start_at": "2026-12-11T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：検証計画",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-1-event-12",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "結果を確認",
+          "start_at": "2026-12-12T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：結果を確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "hypotheses": [
+        {
+          "hypothesis_id": "demo-expanded-1-h1",
+          "case_id": "demo-expanded-1",
+          "code": "H1",
+          "title": "潤滑不足",
+          "mechanism_desc": "潤滑不足が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "CONFIRMED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-1-h2",
+          "case_id": "demo-expanded-1",
+          "code": "H2",
+          "title": "検査条件の不足",
+          "mechanism_desc": "検査条件の不足が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "REJECTED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-1-h3",
+          "case_id": "demo-expanded-1",
+          "code": "H3",
+          "title": "材料硬度の影響",
+          "mechanism_desc": "材料硬度の影響が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "verifications": [
+        {
+          "verification_id": "demo-expanded-1-v1",
+          "case_id": "demo-expanded-1",
+          "hypothesis_id": "demo-expanded-1-h1",
+          "test_method": "条件を変えた再現試験",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "SUPPORTS",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "verification_id": "demo-expanded-1-v2",
+          "case_id": "demo-expanded-1",
+          "hypothesis_id": "demo-expanded-1-h2",
+          "test_method": "良品との比較",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "REFUTES",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "causes": [
+        {
+          "rca_node_id": "demo-expanded-1-cause-1",
+          "case_id": "demo-expanded-1",
+          "cause_stream": "OCCURRENCE",
+          "four_m_category": "METHOD",
+          "statement": "条件管理が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-1-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-1-cause-2",
+          "case_id": "demo-expanded-1",
+          "cause_stream": "ESCAPE",
+          "four_m_category": "METHOD",
+          "statement": "検査の照合が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-1-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "actions": [
+        {
+          "action_id": "demo-expanded-1-action-1",
+          "case_id": "demo-expanded-1",
+          "action_type": "CORRECTIVE",
+          "title": "条件管理の見直し",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "COMPLETED",
+          "completion_note": "更新済み",
+          "completed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "action_id": "demo-expanded-1-action-2",
+          "case_id": "demo-expanded-1",
+          "action_type": "CORRECTIVE",
+          "title": "検査手順を改訂",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "COMPLETED",
+          "completion_note": "更新済み",
+          "completed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "effectiveness": [
+        {
+          "check_id": "demo-expanded-1-effect",
+          "case_id": "demo-expanded-1",
+          "metric_definition": "対象ロットの不良件数",
+          "target_lots_or_sample": "3ロット",
+          "observation_start": "2026-12-01",
+          "observation_end": "2026-12-20",
+          "pass_criteria": "不良ゼロ",
+          "reopen_criteria": "同じ不良が再発",
+          "actual_measurement": "3ロット不良ゼロ",
+          "verdict": "PASSED",
+          "verified_by": "user-inv",
+          "verified_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "demo-expanded-1-evidence-1",
+          "case_id": "demo-expanded-1",
+          "name": "外観写真（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        },
+        {
+          "evidence_id": "demo-expanded-1-evidence-2",
+          "case_id": "demo-expanded-1",
+          "name": "対照試験記録（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        }
+      ],
+      "yokoten": [
+        {
+          "yokoten_id": "demo-expanded-1-yoko-1",
+          "case_id": "demo-expanded-1",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-1",
+          "target_name": "架空ライン 1",
+          "applicability": "APPLICABLE",
+          "exclusion_reason": null,
+          "status": "COMPLETED",
+          "completion_note": "点検項目へ反映",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "yokoten_id": "demo-expanded-1-yoko-2",
+          "case_id": "demo-expanded-1",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-2",
+          "target_name": "架空ライン 2",
+          "applicability": "NOT_APPLICABLE",
+          "exclusion_reason": "構造と工程が異なるため対象外と判断しました。",
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "approvals": [
+        {
+          "approval_req_id": "demo-expanded-1-approval",
+          "case_id": "demo-expanded-1",
+          "gate_type": "G4",
+          "target_snapshot_ver": 1,
+          "snapshot_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "status": "APPROVED",
+          "requested_by": "user-lead",
+          "requested_at": "2026-12-01T00:00:00.000Z",
+          "decided_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "snapshots": [],
+      "lessons": [
+        {
+          "lesson_id": "demo-expanded-1-lesson",
+          "case_id": "demo-expanded-1",
+          "tenant_id": "demo",
+          "title": "条件管理の再利用例",
+          "symptom_summary": "架空の焼付き事例",
+          "root_cause_summary": "条件管理の不足",
+          "effective_action_summary": "条件と検査手順の見直し",
+          "when_to_apply": "同様の工程",
+          "when_not_to_apply": "条件が異なる工程",
+          "one_line_checklist": "条件管理と検査を確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "links": [
+        {
+          "rca_node_id": "demo-expanded-1-cause-1",
+          "action_id": "demo-expanded-1-action-1",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-1-cause-2",
+          "action_id": "demo-expanded-1-action-2",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        }
+      ]
+    },
+    "demo-expanded-2": {
+      "containments": [
+        {
+          "containment_id": "demo-expanded-2-contain",
+          "case_id": "demo-expanded-2",
+          "containment_type": "SHIP_HOLD",
+          "description": "対象ロットの出荷を一時保留",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "logs": [
+        {
+          "log_id": "demo-expanded-2-log-1",
+          "case_id": "demo-expanded-2",
+          "entry_type": "FACT",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "現物の状態と対象ロットを確認"
+        },
+        {
+          "log_id": "demo-expanded-2-log-2",
+          "case_id": "demo-expanded-2",
+          "entry_type": "INFERENCE",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "対照品と条件差を比較する"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "demo-expanded-2-event-1",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "図面改訂",
+          "start_at": "2026-12-01T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：図面改訂",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-2",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "材料受入",
+          "start_at": "2026-12-02T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：材料受入",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-3",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "加工開始",
+          "start_at": "2026-12-03T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：加工開始",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-4",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "設備点検",
+          "start_at": "2026-12-04T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：設備点検",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-5",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "INSPECTION",
+          "event_type_code": "DEMO",
+          "title": "工程内検査",
+          "start_at": "2026-12-05T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：工程内検査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-6",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "SHIPMENT_CUSTOMER",
+          "event_type_code": "DEMO",
+          "title": "出荷確認",
+          "start_at": "2026-12-06T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：出荷確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-7",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "DEFECT_EVENT",
+          "event_type_code": "DEMO",
+          "title": "不具合を検出",
+          "start_at": "2026-12-07T00:00:00.000Z",
+          "fact_type": "INFERENCE",
+          "source_system": "MANUAL",
+          "description": "架空事例：不具合を検出",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-8",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "INVESTIGATION",
+          "event_type_code": "DEMO",
+          "title": "分解調査",
+          "start_at": "2026-12-08T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：分解調査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-9",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "測定記録",
+          "start_at": "2026-12-09T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：測定記録",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-10",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "対照試験",
+          "start_at": "2026-12-10T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：対照試験",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-11",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "検証計画",
+          "start_at": "2026-12-11T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：検証計画",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-2-event-12",
+          "case_id": "demo-expanded-2",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "結果を確認",
+          "start_at": "2026-12-12T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：結果を確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "hypotheses": [
+        {
+          "hypothesis_id": "demo-expanded-2-h1",
+          "case_id": "demo-expanded-2",
+          "code": "H1",
+          "title": "搬送時の接触",
+          "mechanism_desc": "搬送時の接触が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "VERIFYING",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-2-h2",
+          "case_id": "demo-expanded-2",
+          "code": "H2",
+          "title": "洗浄液の影響",
+          "mechanism_desc": "洗浄液の影響が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-2-h3",
+          "case_id": "demo-expanded-2",
+          "code": "H3",
+          "title": "保管中の摩耗",
+          "mechanism_desc": "保管中の摩耗が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "verifications": [
+        {
+          "verification_id": "demo-expanded-2-v1",
+          "case_id": "demo-expanded-2",
+          "hypothesis_id": "demo-expanded-2-h1",
+          "test_method": "条件を変えた再現試験",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "SUPPORTS",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "verification_id": "demo-expanded-2-v2",
+          "case_id": "demo-expanded-2",
+          "hypothesis_id": "demo-expanded-2-h2",
+          "test_method": "良品との比較",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "INCONCLUSIVE",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "verification_id": "demo-expanded-2-v3",
+          "case_id": "demo-expanded-2",
+          "hypothesis_id": "demo-expanded-2-h1",
+          "test_method": "追加条件で再試験",
+          "repro_condition": "別ロット",
+          "pass_fail_criteria": "再現性を確認",
+          "actual_result": "別ロットでは再現せず",
+          "verdict": "REFUTES",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "verification_id": "demo-expanded-2-v4",
+          "case_id": "demo-expanded-2",
+          "hypothesis_id": "demo-expanded-2-h1",
+          "test_method": "追加条件で再試験",
+          "repro_condition": "別ロット",
+          "pass_fail_criteria": "再現性を確認",
+          "actual_result": null,
+          "verdict": "PLANNED",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "causes": [
+        {
+          "rca_node_id": "demo-expanded-2-cause-1",
+          "case_id": "demo-expanded-2",
+          "cause_stream": "OCCURRENCE",
+          "four_m_category": "METHOD",
+          "statement": "条件管理が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-2-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-2-cause-2",
+          "case_id": "demo-expanded-2",
+          "cause_stream": "ESCAPE",
+          "four_m_category": "METHOD",
+          "statement": "検査の照合が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-2-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "actions": [
+        {
+          "action_id": "demo-expanded-2-action-1",
+          "case_id": "demo-expanded-2",
+          "action_type": "CORRECTIVE",
+          "title": "条件管理の見直し",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "OPEN",
+          "completion_note": null,
+          "completed_at": null,
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "action_id": "demo-expanded-2-action-2",
+          "case_id": "demo-expanded-2",
+          "action_type": "CORRECTIVE",
+          "title": "検査手順を改訂",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "OPEN",
+          "completion_note": null,
+          "completed_at": null,
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "effectiveness": [
+        {
+          "check_id": "demo-expanded-2-effect",
+          "case_id": "demo-expanded-2",
+          "metric_definition": "対象ロットの不良件数",
+          "target_lots_or_sample": "3ロット",
+          "observation_start": "2026-12-01",
+          "observation_end": "2026-12-20",
+          "pass_criteria": "不良ゼロ",
+          "reopen_criteria": "同じ不良が再発",
+          "actual_measurement": null,
+          "verdict": "PENDING",
+          "verified_by": null,
+          "verified_at": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "demo-expanded-2-evidence-1",
+          "case_id": "demo-expanded-2",
+          "name": "外観写真（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        },
+        {
+          "evidence_id": "demo-expanded-2-evidence-2",
+          "case_id": "demo-expanded-2",
+          "name": "対照試験記録（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        }
+      ],
+      "yokoten": [
+        {
+          "yokoten_id": "demo-expanded-2-yoko-1",
+          "case_id": "demo-expanded-2",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-1",
+          "target_name": "架空ライン 1",
+          "applicability": "APPLICABLE",
+          "exclusion_reason": null,
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "yokoten_id": "demo-expanded-2-yoko-2",
+          "case_id": "demo-expanded-2",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-2",
+          "target_name": "架空ライン 2",
+          "applicability": "PENDING",
+          "exclusion_reason": null,
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "approvals": [
+        {
+          "approval_req_id": "demo-expanded-2-approval",
+          "case_id": "demo-expanded-2",
+          "gate_type": "G4",
+          "target_snapshot_ver": 1,
+          "snapshot_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "status": "PENDING",
+          "requested_by": "user-lead",
+          "requested_at": "2026-12-01T00:00:00.000Z",
+          "decided_at": null
+        }
+      ],
+      "snapshots": [],
+      "lessons": [],
+      "links": [
+        {
+          "rca_node_id": "demo-expanded-2-cause-1",
+          "action_id": "demo-expanded-2-action-1",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-2-cause-2",
+          "action_id": "demo-expanded-2-action-2",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        }
+      ]
+    },
+    "demo-expanded-3": {
+      "containments": [
+        {
+          "containment_id": "demo-expanded-3-contain",
+          "case_id": "demo-expanded-3",
+          "containment_type": "SHIP_HOLD",
+          "description": "対象ロットの出荷を一時保留",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "logs": [
+        {
+          "log_id": "demo-expanded-3-log-1",
+          "case_id": "demo-expanded-3",
+          "entry_type": "FACT",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "現物の状態と対象ロットを確認"
+        },
+        {
+          "log_id": "demo-expanded-3-log-2",
+          "case_id": "demo-expanded-3",
+          "entry_type": "INFERENCE",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "対照品と条件差を比較する"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "demo-expanded-3-event-1",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "図面改訂",
+          "start_at": "2026-12-01T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：図面改訂",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-2",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "材料受入",
+          "start_at": "2026-12-02T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：材料受入",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-3",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "加工開始",
+          "start_at": "2026-12-03T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：加工開始",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-4",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "設備点検",
+          "start_at": "2026-12-04T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：設備点検",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-5",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "INSPECTION",
+          "event_type_code": "DEMO",
+          "title": "工程内検査",
+          "start_at": "2026-12-05T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：工程内検査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-6",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "SHIPMENT_CUSTOMER",
+          "event_type_code": "DEMO",
+          "title": "出荷確認",
+          "start_at": "2026-12-06T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：出荷確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-7",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "DEFECT_EVENT",
+          "event_type_code": "DEMO",
+          "title": "不具合を検出",
+          "start_at": "2026-12-07T00:00:00.000Z",
+          "fact_type": "INFERENCE",
+          "source_system": "MANUAL",
+          "description": "架空事例：不具合を検出",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-8",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "INVESTIGATION",
+          "event_type_code": "DEMO",
+          "title": "分解調査",
+          "start_at": "2026-12-08T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：分解調査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-9",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "測定記録",
+          "start_at": "2026-12-09T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：測定記録",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-10",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "対照試験",
+          "start_at": "2026-12-10T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：対照試験",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-11",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "検証計画",
+          "start_at": "2026-12-11T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：検証計画",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-3-event-12",
+          "case_id": "demo-expanded-3",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "結果を確認",
+          "start_at": "2026-12-12T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：結果を確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "hypotheses": [
+        {
+          "hypothesis_id": "demo-expanded-3-h1",
+          "case_id": "demo-expanded-3",
+          "code": "H1",
+          "title": "工具の摩耗",
+          "mechanism_desc": "工具の摩耗が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "VERIFYING",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-3-h2",
+          "case_id": "demo-expanded-3",
+          "code": "H2",
+          "title": "温度変化",
+          "mechanism_desc": "温度変化が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-3-h3",
+          "case_id": "demo-expanded-3",
+          "code": "H3",
+          "title": "測定器のずれ",
+          "mechanism_desc": "測定器のずれが現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "verifications": [
+        {
+          "verification_id": "demo-expanded-3-v1",
+          "case_id": "demo-expanded-3",
+          "hypothesis_id": "demo-expanded-3-h1",
+          "test_method": "条件を変えた再現試験",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "SUPPORTS",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "verification_id": "demo-expanded-3-v2",
+          "case_id": "demo-expanded-3",
+          "hypothesis_id": "demo-expanded-3-h2",
+          "test_method": "良品との比較",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "INCONCLUSIVE",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "causes": [
+        {
+          "rca_node_id": "demo-expanded-3-cause-1",
+          "case_id": "demo-expanded-3",
+          "cause_stream": "OCCURRENCE",
+          "four_m_category": "METHOD",
+          "statement": "条件管理が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-3-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-3-cause-2",
+          "case_id": "demo-expanded-3",
+          "cause_stream": "ESCAPE",
+          "four_m_category": "METHOD",
+          "statement": "検査の照合が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-3-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "actions": [
+        {
+          "action_id": "demo-expanded-3-action-1",
+          "case_id": "demo-expanded-3",
+          "action_type": "CORRECTIVE",
+          "title": "条件管理の見直し",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "COMPLETED",
+          "completion_note": "更新済み",
+          "completed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "action_id": "demo-expanded-3-action-2",
+          "case_id": "demo-expanded-3",
+          "action_type": "CORRECTIVE",
+          "title": "検査手順を改訂",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "OPEN",
+          "completion_note": null,
+          "completed_at": null,
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "effectiveness": [
+        {
+          "check_id": "demo-expanded-3-effect",
+          "case_id": "demo-expanded-3",
+          "metric_definition": "対象ロットの不良件数",
+          "target_lots_or_sample": "3ロット",
+          "observation_start": "2026-12-01",
+          "observation_end": "2026-12-20",
+          "pass_criteria": "不良ゼロ",
+          "reopen_criteria": "同じ不良が再発",
+          "actual_measurement": null,
+          "verdict": "PENDING",
+          "verified_by": null,
+          "verified_at": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "demo-expanded-3-evidence-1",
+          "case_id": "demo-expanded-3",
+          "name": "外観写真（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        },
+        {
+          "evidence_id": "demo-expanded-3-evidence-2",
+          "case_id": "demo-expanded-3",
+          "name": "対照試験記録（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        }
+      ],
+      "yokoten": [
+        {
+          "yokoten_id": "demo-expanded-3-yoko-1",
+          "case_id": "demo-expanded-3",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-1",
+          "target_name": "架空ライン 1",
+          "applicability": "APPLICABLE",
+          "exclusion_reason": null,
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "yokoten_id": "demo-expanded-3-yoko-2",
+          "case_id": "demo-expanded-3",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-2",
+          "target_name": "架空ライン 2",
+          "applicability": "PENDING",
+          "exclusion_reason": null,
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "approvals": [
+        {
+          "approval_req_id": "demo-expanded-3-approval",
+          "case_id": "demo-expanded-3",
+          "gate_type": "G4",
+          "target_snapshot_ver": 1,
+          "snapshot_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "status": "PENDING",
+          "requested_by": "user-lead",
+          "requested_at": "2026-12-01T00:00:00.000Z",
+          "decided_at": null
+        }
+      ],
+      "snapshots": [],
+      "lessons": [],
+      "links": [
+        {
+          "rca_node_id": "demo-expanded-3-cause-1",
+          "action_id": "demo-expanded-3-action-1",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-3-cause-2",
+          "action_id": "demo-expanded-3-action-2",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        }
+      ]
+    },
+    "demo-expanded-4": {
+      "containments": [
+        {
+          "containment_id": "demo-expanded-4-contain",
+          "case_id": "demo-expanded-4",
+          "containment_type": "SHIP_HOLD",
+          "description": "対象ロットの出荷を一時保留",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "logs": [
+        {
+          "log_id": "demo-expanded-4-log-1",
+          "case_id": "demo-expanded-4",
+          "entry_type": "FACT",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "現物の状態と対象ロットを確認"
+        },
+        {
+          "log_id": "demo-expanded-4-log-2",
+          "case_id": "demo-expanded-4",
+          "entry_type": "INFERENCE",
+          "occurred_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "author_user_id": "user-inv",
+          "body_markdown": "対照品と条件差を比較する"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "demo-expanded-4-event-1",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "図面改訂",
+          "start_at": "2026-12-01T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：図面改訂",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-2",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "材料受入",
+          "start_at": "2026-12-02T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：材料受入",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-3",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "加工開始",
+          "start_at": "2026-12-03T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：加工開始",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-4",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "設備点検",
+          "start_at": "2026-12-04T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：設備点検",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-5",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "INSPECTION",
+          "event_type_code": "DEMO",
+          "title": "工程内検査",
+          "start_at": "2026-12-05T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：工程内検査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-6",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "SHIPMENT_CUSTOMER",
+          "event_type_code": "DEMO",
+          "title": "出荷確認",
+          "start_at": "2026-12-06T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：出荷確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-7",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "DEFECT_EVENT",
+          "event_type_code": "DEMO",
+          "title": "不具合を検出",
+          "start_at": "2026-12-07T00:00:00.000Z",
+          "fact_type": "INFERENCE",
+          "source_system": "MANUAL",
+          "description": "架空事例：不具合を検出",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-8",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "INVESTIGATION",
+          "event_type_code": "DEMO",
+          "title": "分解調査",
+          "start_at": "2026-12-08T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：分解調査",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-9",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "DESIGN_CHANGE",
+          "event_type_code": "DEMO",
+          "title": "測定記録",
+          "start_at": "2026-12-09T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：測定記録",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-10",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "MATERIAL_LOT",
+          "event_type_code": "DEMO",
+          "title": "対照試験",
+          "start_at": "2026-12-10T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：対照試験",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-11",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "MANUFACTURING",
+          "event_type_code": "DEMO",
+          "title": "検証計画",
+          "start_at": "2026-12-11T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：検証計画",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "event_id": "demo-expanded-4-event-12",
+          "case_id": "demo-expanded-4",
+          "tenant_id": "demo",
+          "lane_category": "EQUIPMENT",
+          "event_type_code": "DEMO",
+          "title": "結果を確認",
+          "start_at": "2026-12-12T00:00:00.000Z",
+          "fact_type": "FACT",
+          "source_system": "MANUAL",
+          "description": "架空事例：結果を確認",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "hypotheses": [
+        {
+          "hypothesis_id": "demo-expanded-4-h1",
+          "case_id": "demo-expanded-4",
+          "code": "H1",
+          "title": "ラベル照合漏れ",
+          "mechanism_desc": "ラベル照合漏れが現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "VERIFYING",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-4-h2",
+          "case_id": "demo-expanded-4",
+          "code": "H2",
+          "title": "データ転記ミス",
+          "mechanism_desc": "データ転記ミスが現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "hypothesis_id": "demo-expanded-4-h3",
+          "case_id": "demo-expanded-4",
+          "code": "H3",
+          "title": "印字装置の不良",
+          "mechanism_desc": "印字装置の不良が現象に影響する可能性",
+          "falsification_criteria": "条件を変えても現象が再現しない",
+          "status": "UNVERIFIED",
+          "owner_user_id": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "verifications": [
+        {
+          "verification_id": "demo-expanded-4-v1",
+          "case_id": "demo-expanded-4",
+          "hypothesis_id": "demo-expanded-4-h1",
+          "test_method": "条件を変えた再現試験",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "SUPPORTS",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "verification_id": "demo-expanded-4-v2",
+          "case_id": "demo-expanded-4",
+          "hypothesis_id": "demo-expanded-4-h2",
+          "test_method": "良品との比較",
+          "repro_condition": "対象条件と対照条件を比較",
+          "pass_fail_criteria": "事前定義した差を比較",
+          "actual_result": "測定結果を確認",
+          "verdict": "INCONCLUSIVE",
+          "executed_by": "user-inv",
+          "executed_at": "2026-12-01T00:00:00.000Z",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "causes": [
+        {
+          "rca_node_id": "demo-expanded-4-cause-1",
+          "case_id": "demo-expanded-4",
+          "cause_stream": "OCCURRENCE",
+          "four_m_category": "METHOD",
+          "statement": "条件管理が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-4-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-4-cause-2",
+          "case_id": "demo-expanded-4",
+          "cause_stream": "ESCAPE",
+          "four_m_category": "METHOD",
+          "statement": "検査の照合が不十分",
+          "is_root_cause": true,
+          "supported_by_hypothesis_id": "demo-expanded-4-h1",
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "actions": [
+        {
+          "action_id": "demo-expanded-4-action-1",
+          "case_id": "demo-expanded-4",
+          "action_type": "CORRECTIVE",
+          "title": "条件管理の見直し",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "OPEN",
+          "completion_note": null,
+          "completed_at": null,
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "action_id": "demo-expanded-4-action-2",
+          "case_id": "demo-expanded-4",
+          "action_type": "CORRECTIVE",
+          "title": "検査手順を改訂",
+          "plan_detail": "手順と確認項目を更新",
+          "assignee_user_id": "user-lead",
+          "due_date": "2026-12-30",
+          "status": "OPEN",
+          "completion_note": null,
+          "completed_at": null,
+          "created_by": "user-lead",
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "effectiveness": [
+        {
+          "check_id": "demo-expanded-4-effect",
+          "case_id": "demo-expanded-4",
+          "metric_definition": "対象ロットの不良件数",
+          "target_lots_or_sample": "3ロット",
+          "observation_start": "2026-12-01",
+          "observation_end": "2026-12-20",
+          "pass_criteria": "不良ゼロ",
+          "reopen_criteria": "同じ不良が再発",
+          "actual_measurement": null,
+          "verdict": "PENDING",
+          "verified_by": null,
+          "verified_at": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "demo-expanded-4-evidence-1",
+          "case_id": "demo-expanded-4",
+          "name": "外観写真（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        },
+        {
+          "evidence_id": "demo-expanded-4-evidence-2",
+          "case_id": "demo-expanded-4",
+          "name": "対照試験記録（架空）",
+          "location": "demo://fictional",
+          "memo": "架空の証拠メタデータ",
+          "version_label": "1",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "fixed_at": "2026-12-01T00:00:00.000Z",
+          "created_by": "user-lead"
+        }
+      ],
+      "yokoten": [
+        {
+          "yokoten_id": "demo-expanded-4-yoko-1",
+          "case_id": "demo-expanded-4",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-1",
+          "target_name": "架空ライン 1",
+          "applicability": "APPLICABLE",
+          "exclusion_reason": null,
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "yokoten_id": "demo-expanded-4-yoko-2",
+          "case_id": "demo-expanded-4",
+          "target_type": "LINE_PROCESS",
+          "target_code": "LINE-2",
+          "target_name": "架空ライン 2",
+          "applicability": "PENDING",
+          "exclusion_reason": null,
+          "status": "PENDING",
+          "completion_note": null,
+          "created_at": "2026-12-01T00:00:00.000Z",
+          "updated_at": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "approvals": [
+        {
+          "approval_req_id": "demo-expanded-4-approval",
+          "case_id": "demo-expanded-4",
+          "gate_type": "G4",
+          "target_snapshot_ver": 1,
+          "snapshot_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "status": "PENDING",
+          "requested_by": "user-lead",
+          "requested_at": "2026-12-01T00:00:00.000Z",
+          "decided_at": null
+        }
+      ],
+      "snapshots": [],
+      "lessons": [],
+      "links": [
+        {
+          "rca_node_id": "demo-expanded-4-cause-1",
+          "action_id": "demo-expanded-4-action-1",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "rca_node_id": "demo-expanded-4-cause-2",
+          "action_id": "demo-expanded-4-action-2",
+          "created_at": "2026-12-01T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  "notifications": [
+    {
+      "notification_id": "demo-expanded-1-notification",
+      "tenant_id": "demo",
+      "recipient_user_id": "user-lead",
+      "case_id": "demo-expanded-1",
+      "category": "ASSIGNED",
+      "title": "軸受の焼付きの確認",
+      "message": "架空の調査内容を確認してください。",
+      "link_path": "#/cases/demo-expanded-1/home",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "notification_id": "demo-expanded-2-notification",
+      "tenant_id": "demo",
+      "recipient_user_id": "user-lead",
+      "case_id": "demo-expanded-2",
+      "category": "ASSIGNED",
+      "title": "部品表面の傷の確認",
+      "message": "架空の調査内容を確認してください。",
+      "link_path": "#/cases/demo-expanded-2/home",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "notification_id": "demo-expanded-3-notification",
+      "tenant_id": "demo",
+      "recipient_user_id": "user-lead",
+      "case_id": "demo-expanded-3",
+      "category": "ASSIGNED",
+      "title": "寸法のばらつきの確認",
+      "message": "架空の調査内容を確認してください。",
+      "link_path": "#/cases/demo-expanded-3/home",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "notification_id": "demo-expanded-4-notification",
+      "tenant_id": "demo",
+      "recipient_user_id": "user-lead",
+      "case_id": "demo-expanded-4",
+      "category": "ASSIGNED",
+      "title": "梱包ラベルの誤表示の確認",
+      "message": "架空の調査内容を確認してください。",
+      "link_path": "#/cases/demo-expanded-4/home",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_id": "demo-expanded-1-lesson",
+      "case_id": "demo-expanded-1",
+      "tenant_id": "demo",
+      "title": "条件管理の再利用例",
+      "symptom_summary": "架空の焼付き事例",
+      "root_cause_summary": "条件管理の不足",
+      "effective_action_summary": "条件と検査手順の見直し",
+      "when_to_apply": "同様の工程",
+      "when_not_to_apply": "条件が異なる工程",
+      "one_line_checklist": "条件管理と検査を確認",
+      "created_by": "user-lead",
+      "created_at": "2026-12-01T00:00:00.000Z",
+      "updated_at": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "audit": [
+    {
+      "case_id": "demo-expanded-1",
+      "entity_type": "CASE",
+      "entity_id": "demo-expanded-1",
+      "action": "CREATE",
+      "actor_user_id": "user-lead",
+      "actor_role": "DEMO",
+      "after_json": "{\"title\": \"軸受の焼付き\"}",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "case_id": "demo-expanded-2",
+      "entity_type": "CASE",
+      "entity_id": "demo-expanded-2",
+      "action": "CREATE",
+      "actor_user_id": "user-lead",
+      "actor_role": "DEMO",
+      "after_json": "{\"title\": \"部品表面の傷\"}",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "case_id": "demo-expanded-3",
+      "entity_type": "CASE",
+      "entity_id": "demo-expanded-3",
+      "action": "CREATE",
+      "actor_user_id": "user-lead",
+      "actor_role": "DEMO",
+      "after_json": "{\"title\": \"寸法のばらつき\"}",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "case_id": "demo-expanded-4",
+      "entity_type": "CASE",
+      "entity_id": "demo-expanded-4",
+      "action": "CREATE",
+      "actor_user_id": "user-lead",
+      "actor_role": "DEMO",
+      "after_json": "{\"title\": \"梱包ラベルの誤表示\"}",
+      "created_at": "2026-12-01T00:00:00.000Z"
+    }
+  ]
+}

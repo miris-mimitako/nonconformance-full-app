@@ -1,3 +1,4 @@
+import { seedDemo } from './demoSeed.js';
 import { DuckDBInstance } from '@duckdb/node-api';
 import { Hono } from 'hono';
 import { serve } from '@hono/node-server';
@@ -27,6 +28,7 @@ if(!seed.length){
  const names=['図面改訂 C','材料ロット受入','旋削工程','設備保守','受入検査','出荷・顧客運転','焼付き発生（推定）','異音検出','封じ込め','分解調査','測定','検証計画'];
  for(let i=0;i<12;i++){const date=new Date(Date.UTC(2026,11,2+i*2)).toISOString();await run('insert into events(event_id,case_id,tenant_id,lane_category,event_type_code,title,start_at,end_at,fact_type,source_system,created_by,created_at,updated_at) values (?,?,?,?,?,?,?,?,?,?,?,?,?)',[id(),'case-0084','demo',lanes[i%8],'DEMO',names[i],date,i===5?'2026-12-20T00:00:00.000Z':null,i===6?'INFERENCE':'FACT','MANUAL','user-lead',t,t]);}
 }
+await seedDemo(root,run,rows);
 const app=new Hono();
 app.onError((e,c)=>{ const err=e as any; return c.json({error:{code:err.code || 'VALIDATION_ERROR',message:e.message}},(err.status || 400) as any)});
 app.use('/api/*',async(c,next)=>{try{await serial(async()=>{await next()})}catch(e){throw e}});

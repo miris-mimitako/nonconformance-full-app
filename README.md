@@ -15,7 +15,7 @@ npm run dev
 - API: http://localhost:3001/api/health
 - 停止: 実行ターミナルで Ctrl+C。再起動は同じコマンド。
 - 本番相当の静的配信: 開発サーバーを停止してから `npm run build`、`npm start`。画面は http://localhost:3001 。
-- DB: `data/defect.duckdb`。Honoの単一プロセスが所有し、再起動後も保持します。複数サーバーで同じファイルを開かないでください。初回はDDL・デモ案件 `INC-2026-0084` と12イベントを投入します。
+- DB: `data/defect.duckdb`。Honoの単一プロセスが所有し、再起動後も保持します。複数サーバーで同じファイルを開かないでください。初回は従来のデモ案件に加え、架空案件4件（イベント48件・仮説12件・検証10件）を投入します。既存DBにも一度だけ追加し、既存案件は削除・更新しません。
 
 ## デモユーザー
 
@@ -46,7 +46,7 @@ npm workspaces の `packages/shared`、Honoと `@duckdb/node-api` の `apps/serv
 
 ## GitHub Pages の公開デモ
 
-GitHub Pages ではフロントエンドを静的に配信します。公開版は架空データだけを使う**閲覧専用デモ**で、API・DuckDB に接続せず、登録・更新はできません。実データや秘密情報を公開成果物へ含めないでください。ローカル版の API サーバーをネットワーク公開しないでください。
+GitHub Pages ではフロントエンドを静的に配信します。公開版は架空案件4件（イベント48件・仮説12件・検証10件）のみを使う**閲覧専用デモ**で、API・DuckDB に接続せず、登録・更新はできません。実データや秘密情報を公開成果物へ含めないでください。ローカル版の API サーバーをネットワーク公開しないでください。
 
 公開先（設定とデプロイ完了後）：https://miris-mimitako.github.io/nonconformance-full-app/
 

@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {DuckDBInstance} from '@duckdb/node-api';
+import {seedDemo} from '../src/demoSeed.js';
+const db=await DuckDBInstance.create(':memory:');const conn=await db.connect();
+for(const name of ['001_init.sql','002_extra.sql'])await conn.run(await readFile(`apps/server/src/db/${name}`,'utf8'));
+const run=async(sql:string,p:any[]=[])=>{await conn.run(sql,p)};
+const rows=async(sql:string,p:any[]=[]) => (await conn.runAndReadAll(sql,p)).getRowObjectsJson() as any[];
+await run(`insert into cases(case_id,case_number,tenant_id,track_type,status,severity,title,problem_fact,occurred_at,detected_at,owner_user_id,created_by,created_at,updated_at) values ('existing','EXISTING','demo','FULL_8D','INVESTIGATING','S2','既存案件','既存データ','2026','2026','user-lead','user-lead','2026','2026')`);
+await seedDemo(process.cwd(),run,rows);
+await run("update cases set title='変更した架空案件' where case_id='demo-expanded-1'");
+await seedDemo(process.cwd(),run,rows);
+assert.equal(Number((await rows('select count(*) n from cases'))[0].n),5);
+assert.equal((await rows("select title from cases where case_id='existing'"))[0].title,'既存案件');
+assert.equal((await rows("select title from cases where case_id='demo-expanded-1'"))[0].title,'変更した架空案件');
+for(const [table,n] of Object.entries({events:48,hypotheses:12,verifications:10,demo_evidence:8,actions:8,yokoten_items:8,rca_nodes:8,effectiveness_checks:4,approvals:4,timeline_logs:8}))assert.equal(Number((await rows(`select count(*) n from ${table}`))[0].n),n,table);
+assert.equal(Number((await rows('select count(*) n from verifications v left join hypotheses h on v.hypothesis_id=h.hypothesis_id and v.case_id=h.case_id where h.hypothesis_id is null'))[0].n),0);
+console.log('PASS: 既存DBへの追加、冪等性、既存案件・変更の保持、件数・対応');
