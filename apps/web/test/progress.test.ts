@@ -1,0 +1,14 @@
+﻿import assert from 'node:assert/strict';
+import {isOld,progress} from '../src/progress';
+const since='2026-12-27T12:00:00.000Z';
+assert.equal(isOld({fixed_at:'2026-12-27T11:00:00.000Z'},since),true);
+assert.equal(isOld({requested_at:'2026-12-27T12:00:00.000Z'},since),false);
+const empty=progress({},[],since);
+assert.equal(empty.hypotheses,'未充足');
+const sets={containments:[{created_at:since}],logs:[{created_at:since,entry_type:'FACT'}],hypotheses:[{created_at:since,hypothesis_id:'h',status:'UNVERIFIED'}],verifications:[{created_at:since,hypothesis_id:'h',actual_result:'測定',verdict:'SUPPORTS'}],causes:[{created_at:since,cause_stream:'OCCURRENCE'},{created_at:since,cause_stream:'ESCAPE'}],actions:[{created_at:since,status:'COMPLETED'}],effectiveness:[{created_at:since,verdict:'PASSED'}],yokoten:[{created_at:since,applicability:'APPLICABLE',status:'COMPLETED'}],approvals:[{requested_at:since,status:'APPROVED'}]};
+const done=progress(sets,[],since);
+for(const [key,value] of Object.entries(done))assert.equal(value,'充足',key);
+assert.equal(progress(sets,['流出原因が必要です'],since).causes,'未充足');
+assert.equal(progress(sets,[],undefined,true).triage,'要確認');
+assert.equal(progress(sets,[],'2026-12-28T00:00:00.000Z').approvals,'未充足');
+console.log('PASS 工程判定、ゲート、旧世代と世代日時不明');
