@@ -1,6 +1,6 @@
-﻿# 不具合調査・再発防止アプリ
+# 不具合調査・再発防止アプリ
 
-不具合の起票から、調査・原因・対策・効果確認・横展開・承認・クローズ・再開を試せるローカルMVPです。実業務向けの認証・アクセス制御や証拠原本の保全はありません。**デモ専用として使用し、機密情報を入力したりネットワーク公開したりしないでください。** 詳細な不足と検証結果は [QA_RESULT.md](QA_RESULT.md) を参照してください。
+不具合の起票から、調査・原因・対策・効果確認・横展開・承認・クローズ・再開を試せるローカルMVPです。実業務向けの認証・アクセス制御や証拠原本の保全はありません。**デモ専用として使用し、機密情報を入力せず、ローカル API サーバーをネットワーク公開しないでください。** 詳細な不足と検証結果は [QA_RESULT.md](QA_RESULT.md) を参照してください。
 
 ## 起動
 
@@ -43,3 +43,20 @@ npm run dev
 npm workspaces の `packages/shared`、Honoと `@duckdb/node-api` の `apps/server`、Vite・React・EChartsの `apps/web`。書込みはプロセス内で直列化し、案件版の期待値不一致は409、業務更新と監査記録は同一トランザクションです。案件データ・ゲート判定・スナップショットは簡易実装です。
 
 証拠のハッシュは入力した名称・場所・メモ・版番号のメタデータに対するもので、ファイルのアップロードや原本バイトの検証ではありません。承認は最終クローズの単一ゲートです。デモ認証以外のACL、電子署名、外部通知、監査チェーン検証、マイグレーション管理、バックアップ・障害復旧、社外向けマスク、標準更新、冪等性、負荷試験は未実装です。イベントのCSV重複防止、詳細な時刻精度・タイムゾーン、重なり回避、証拠への画面内遷移なども未完了。画面の通し操作や一部グラフ操作は未検証です。
+
+## GitHub Pages の公開デモ
+
+GitHub Pages ではフロントエンドを静的に配信します。公開版は架空データだけを使う**閲覧専用デモ**で、API・DuckDB に接続せず、登録・更新はできません。実データや秘密情報を公開成果物へ含めないでください。ローカル版の API サーバーをネットワーク公開しないでください。
+
+公開先（設定とデプロイ完了後）：https://miris-mimitako.github.io/nonconformance-full-app/
+
+GitHub リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択します。変更を `master` に push すると `.github/workflows/pages.yml` が静的ビルドを作り、`apps/web/dist` のみを Pages にデプロイします。Actions タブから手動実行する場合も `master` を選んでください。Pages や Actions の利用可否・環境の保護設定はリポジトリ側の設定に依存します。
+
+公開用ビルドのローカル確認：
+
+```powershell
+npm run build -w apps/web -- --mode pages
+npm exec -w apps/web -- vite preview --mode pages --host 127.0.0.1 --port 4174
+```
+
+`http://127.0.0.1:4174/nonconformance-full-app/` を開きます。通常の `npm run dev` や `npm run build` は従来どおりローカル API を使用し、ルート `/` 用にビルドします。
