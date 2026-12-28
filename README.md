@@ -60,3 +60,5 @@ npm exec -w apps/web -- vite preview --mode pages --host 127.0.0.1 --port 4174
 ```
 
 `http://127.0.0.1:4174/nonconformance-full-app/` を開きます。通常の `npm run dev` や `npm run build` は従来どおりローカル API を使用し、ルート `/` 用にビルドします。
+
+関連資料：[論文調査と取り込み方針の統合ドキュメント](docs/34_論文調査と取り込み方針_統合ドキュメント_2026-12-28.md)
