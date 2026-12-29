@@ -48,7 +48,11 @@ npm workspaces の `packages/shared`、Honoと `@duckdb/node-api` の `apps/serv
 
 GitHub Pages ではフロントエンドを静的に配信します。公開版は架空案件4件（イベント48件・仮説12件・検証10件）のみを使う**閲覧専用デモ**で、API・DuckDB に接続せず、登録・更新はできません。実データや秘密情報を公開成果物へ含めないでください。ローカル版の API サーバーをネットワーク公開しないでください。
 
-公開先（設定とデプロイ完了後）：https://miris-mimitako.github.io/nonconformance-full-app/
+公開先（設定とデプロイ完了後）：
+
+- トップ：https://miris-mimitako.github.io/nonconformance-full-app/
+- デモ：https://miris-mimitako.github.io/nonconformance-full-app/demo/
+- KT法レポート：https://miris-mimitako.github.io/nonconformance-full-app/reports/kt/
 
 GitHub リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択します。変更を `master` に push すると `.github/workflows/pages.yml` が静的ビルドを作り、`apps/web/dist` のみを Pages にデプロイします。Actions タブから手動実行する場合も `master` を選んでください。Pages や Actions の利用可否・環境の保護設定はリポジトリ側の設定に依存します。
 
@@ -62,3 +66,28 @@ npm exec -w apps/web -- vite preview --mode pages --host 127.0.0.1 --port 4174
 `http://127.0.0.1:4174/nonconformance-full-app/` を開きます。通常の `npm run dev` や `npm run build` は従来どおりローカル API を使用し、ルート `/` 用にビルドします。
 
 関連資料：[論文調査と取り込み方針の統合ドキュメント](docs/34_論文調査と取り込み方針_統合ドキュメント_2026-12-28.md)、[FTA実例調査の統合ドキュメント](docs/41_FTA実例_統合ドキュメント_2026-12-28.md)
+
+
+## 調査資料 43〜63
+
+- [43_antigravity_FTA実例_レビュー論文_2026-12-28](docs/43_antigravity_FTA実例_レビュー論文_2026-12-28.md)
+- [44_FMEA役割_統合レポート_2026-12-29](docs/44_FMEA役割_統合レポート_2026-12-29.md)
+- [45_miri_FMEA役割_製造品質_2026-12-29](docs/45_miri_FMEA役割_製造品質_2026-12-29.md)
+- [46_chatgpt_FMEA役割_業界規格_2026-12-29](docs/46_chatgpt_FMEA役割_業界規格_2026-12-29.md)
+- [47_antigravity_FMEA役割_FTA比較設計_2026-12-29](docs/47_antigravity_FMEA役割_FTA比較設計_2026-12-29.md)
+- [48_やり取りログ_FMEA役割_2026-12-29](docs/48_やり取りログ_FMEA役割_2026-12-29.md)
+- [49_その他RCA手法_統合レポート_2026-12-29](docs/49_その他RCA手法_統合レポート_2026-12-29.md)
+- [50_miri_その他RCA手法_製造品質_2026-12-29](docs/50_miri_その他RCA手法_製造品質_2026-12-29.md)
+- [51_chatgpt_その他RCA手法_業界規格実例_2026-12-29](docs/51_chatgpt_その他RCA手法_業界規格実例_2026-12-29.md)
+- [52_antigravity_その他RCA手法_学術比較設計_2026-12-29](docs/52_antigravity_その他RCA手法_学術比較設計_2026-12-29.md)
+- [53_やり取りログ_その他RCA手法_2026-12-29](docs/53_やり取りログ_その他RCA手法_2026-12-29.md)
+- [54_条件分岐手順_統合手順書_2026-12-29](docs/54_条件分岐手順_統合手順書_2026-12-29.md)
+- [55_miri_条件分岐手順_原案_2026-12-29](docs/55_miri_条件分岐手順_原案_2026-12-29.md)
+- [56_chatgpt_条件分岐手順_業界実務照合_2026-12-29](docs/56_chatgpt_条件分岐手順_業界実務照合_2026-12-29.md)
+- [57_antigravity_条件分岐手順_資料精査アプリ示唆_2026-12-29](docs/57_antigravity_条件分岐手順_資料精査アプリ示唆_2026-12-29.md)
+- [58_やり取りログ_条件分岐手順_2026-12-29](docs/58_やり取りログ_条件分岐手順_2026-12-29.md)
+- [59_KT法アプリ_統合レポート_2026-12-29](docs/59_KT法アプリ_統合レポート_2026-12-29.md)
+- [60_miri_KT法アプリ_全体構成_2026-12-29](docs/60_miri_KT法アプリ_全体構成_2026-12-29.md)
+- [61_chatgpt_KT法アプリ_探索機能比較_2026-12-29](docs/61_chatgpt_KT法アプリ_探索機能比較_2026-12-29.md)
+- [62_antigravity_KT法アプリ_UI構成分析_2026-12-29](docs/62_antigravity_KT法アプリ_UI構成分析_2026-12-29.md)
+- [63_やり取りログ_KT法アプリ_2026-12-29](docs/63_やり取りログ_KT法アプリ_2026-12-29.md)

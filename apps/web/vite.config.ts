@@ -1,8 +1,9 @@
 ﻿import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import { pagesSite } from './pages-site.mjs';
 
 export default defineConfig(({ mode }) => ({
-  plugins: [react()],
+  plugins: [react(), ...(mode === 'pages' ? [pagesSite()] : [])],
   // Pages のビルドだけをサブディレクトリ配信に合わせる。
   base: mode === 'pages' ? '/nonconformance-full-app/' : '/',
   define: { __PAGES_DEMO__: JSON.stringify(mode === 'pages') },
