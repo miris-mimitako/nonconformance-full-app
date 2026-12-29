@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KT法アプリ｜架空デモ</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="header-inner"><a href="../">← デモ案内に戻る</a><span>QUALITY / KT DEMO</span></div></header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">PROBLEM ANALYSIS · SAMPLE 01</p><h1>問題を、対比から考える。</h1><p>事実の違いを手がかりに、候補が説明できるかを試します。</p></div><span class="sample-label">架空データ / 閲覧専用</span></div>
+    <div class="notice"><strong>操作できるサンプルです。</strong> 判定はこの画面内だけで変わり、保存・送信・実データ連携は行いません。再読み込みすると初期状態に戻ります。</div>
+    <section class="definition"><div><span class="section-number">01 / 問題定義</span><h2>何が起きているか</h2></div><p>製造ラインAの軸受に、朝の稼働開始後に焼付きが発生する。</p><small>架空ケース：軸受の焼付き</small></section>
+    <section><div class="section-head"><div><span class="section-number">02 / 問題の明確化</span><h2>IS と IS NOT を対比する</h2><p>発生した事実と発生していない事実を並べ、区別と変化を確認します。</p></div><span class="tag">4つの観点</span></div><div id="specification"></div></section>
+    <section><div class="section-head"><div><span class="section-number">03 / 候補の評価</span><h2>候補を一つずつ照合する</h2><p>候補を選び、各事実を説明できるか変更してください。✕が一つでもあれば棄却します。</p></div><button id="reset" class="reset" type="button">初期状態に戻す</button></div><div class="legend"><span>✓ 説明可</span><span>✕ 矛盾・棄却</span><span>△ 要仮定</span><span>? 未判定</span></div><div id="evaluation"></div></section>
+    <section><div class="section-head"><div><span class="section-number">04 / 次の一手</span><h2>確認テストへ進む</h2><p>保持候補のうち、未判定と仮定が少ない候補を優先しています。</p></div></div><div id="plan" aria-live="polite"></div><div class="stages"><div><strong>最有力候補</strong><span>照合結果に基づく暫定順位</span></div><div><strong>検証済み原因</strong><span>確認テスト後に判断・未確定</span></div><div><strong>対策の有効性</strong><span>対策後に別途確認・未評価</span></div></div></section>
+    <footer>KT法アプリの操作イメージ · 架空の事例と判定です</footer>
+  </main>
+</body>
+</html>
