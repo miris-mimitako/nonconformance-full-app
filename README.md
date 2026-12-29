@@ -53,6 +53,7 @@ GitHub Pages ではフロントエンドを静的に配信します。公開版�
 - トップ：https://miris-mimitako.github.io/nonconformance-full-app/
 - デモ：https://miris-mimitako.github.io/nonconformance-full-app/demo/
 - KT法アプリのデモ：https://miris-mimitako.github.io/nonconformance-full-app/kt/ （架空データ・画面内操作のみ）
+- Change Analysis × KT法 D案：https://miris-mimitako.github.io/nonconformance-full-app/change-kt-d/ （イベントを折り畳んで俯瞰する架空デモ）
 
 GitHub リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択します。変更を `master` に push すると `.github/workflows/pages.yml` が静的ビルドを作り、`apps/web/dist` のみを Pages にデプロイします。Actions タブから手動実行する場合も `master` を選んでください。Pages や Actions の利用可否・環境の保護設定はリポジトリ側の設定に依存します。
 
